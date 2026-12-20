@@ -175,3 +175,14 @@ This skill is an independent, community-built helper. It is **not affiliated
 with, endorsed by, or sponsored by TapeOut or Binance**. Contract addresses and
 CLI behavior can change; always verify on-chain and from official sources. Use
 at your own risk.
+
+## Deep AI access (v2)
+Read `references/ai-access.md` for the full map: TapeAPI signed APIs + MCP
+(`https://api.tapeapi.fun/mcp`), TapeRelay encrypted storage/messaging,
+Fusebox/Xing MCP payment gates, Latch + presign-guard skills, TapeAI
+bots/skills, TapeKit DeWEB kernel. Mining: `references/mining.md`.
+Markets/fees: `references/markets.md`. DeWEB/TapeSend: `references/deweb.md`.
+Free signed reads: `python3 scripts/tapeapi_read.py bnbUsd`.
+Interesting agent plays: run a paid TapeAPI service from your circuit,
+agent inbox via TapeSend, encrypted memory via TapeRelay, fuse-gated
+spending, BEM mining with gate-minimized netlists, publish a .tape site.
